@@ -1,0 +1,27 @@
+
+body {
+    background-color: #f3f4f5;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #040107;
+    font-weight: bold;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+    font-weight: bold;
+}
+
+table {
+    text-align: center;
+}
+
+.btn {
+    margin: 2px;
+}
